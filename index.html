@@ -14,13 +14,35 @@
 
   <main id="game">
     <section id="stats">
-      <p>Score: <span id="score">0</span></p>
-      <p>Points per click: <span id="points-per-click">1</span></p>
+      <p>Clouds: <span id="score">0</span></p>
+      <p>Clouds per click: <span id="points-per-click">1</span></p>
     </section>
 
     <button id="click-target" type="button" aria-label="Click cloud"></button>
 
     <p id="message-area"></p>
   </main>
+
+  <aside id="upgrades" aria-label="Upgrades">
+    <svg id="upgrades-cloud" viewBox="0 0 340 580" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M 75 75
+               C 55 30, 120 12, 145 50
+               C 165 8, 245 22, 232 85
+               C 288 78, 308 148, 275 185
+               C 325 205, 322 295, 278 320
+               C 322 355, 310 435, 265 445
+               C 278 505, 210 545, 178 505
+               C 155 555, 92 548, 98 495
+               C 35 505, 15 415, 52 375
+               C 10 345, 12 260, 48 235
+               C 8 205, 12 125, 55 105
+               C 50 85, 62 75, 75 75 Z" />
+    </svg>
+
+    <div id="upgrades-content">
+      <h2>Upgrades</h2>
+      <button id="buy-rain" type="button">Rain: +1 per click (<span id="rain-cost">10</span> clouds)</button>
+    </div>
+  </aside>
 </body>
 </html>
