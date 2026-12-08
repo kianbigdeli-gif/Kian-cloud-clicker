@@ -4,26 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cloud Clicker</title>
+  <!-- Kopplar CSS och JS -->
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  <!-- Titel uppe till vänster -->
   <header>
     <h1>Cloud Clicker</h1>
   </header>
 
+  <!-- Huvudspel -->
   <main id="game">
     <section id="stats">
       <p>Clouds: <span id="score">0</span></p>
       <p>Clouds per click: <span id="points-per-click">1</span></p>
     </section>
 
+    <!-- Klickmolnet (ai) -->
     <button id="click-target" type="button" aria-label="Click cloud"></button>
 
+    <!-- Meddelandetext -->
     <p id="message-area"></p>
   </main>
 
+  <!-- Uppgraderingsmoln (ai) -->
   <aside id="upgrades" aria-label="Upgrades">
+    <!-- SVG-moln (ai) -->
     <svg id="upgrades-cloud" viewBox="0 0 340 580" preserveAspectRatio="none" aria-hidden="true">
       <path d="M 75 75
                C 55 30, 120 12, 145 50
@@ -39,10 +46,16 @@
                C 50 85, 62 75, 75 75 Z" />
     </svg>
 
+    <!-- Uppgraderingsknappar -->
     <div id="upgrades-content">
       <h2>Upgrades</h2>
-      <button id="buy-rain" type="button">Rain: +1 per click (<span id="rain-cost">10</span> clouds)</button>
+      <button id="buy-rain" class="upgrade-btn" type="button">Rain: +1 per click (Lv. 0, <span id="rain-cost">100</span> clouds)</button>
+      <button id="buy-breeze" class="upgrade-btn" type="button">Breeze: +5 per click (Lv. 0, <span id="breeze-cost">500</span> clouds)</button>
+      <button id="buy-storm" class="upgrade-btn" type="button">Storm: +10 per click (Lv. 0, <span id="storm-cost">2500</span> clouds)</button>
     </div>
   </aside>
+
+  <!-- Reset-knapp -->
+  <button id="reset-btn" type="button">Reset</button>
 </body>
 </html>
